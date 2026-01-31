@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Red Brush SVG Drawing Pad</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f4f4f4;
+        padding:20px;
+    }
+
+    h2{
+        margin-bottom:6px;
+    }
+
+    .toolbar{
+        display:flex;
+        gap:15px;
+        align-items:center;
+        margin-bottom:12px;
+    }
+
+    svg{
+        background:white;
+        border:2px solid #333;
+        border-radius:6px;
+        cursor: crosshair;
+    }
+
+    button{
+        padding:6px 12px;
+        cursor:pointer;
+    }
+
+    polyline{
+        fill:none;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>Sketch Pad </h2>
+<p>Hold the pointer and Draw your stuff !! :D </p>
+
+<div class="toolbar">
+    <label>
+        Brush size:
+        <input type="range" id="brushSize" min="1" max="12" value="4">
+    </label>
+
+    <button id="clearBtn">Clear Sketch </button>
+</div>
+
+<svg id="canvas" width="900" height="500"></svg>
+
+<script src="index.js"></script>
+</body>
+</html>
